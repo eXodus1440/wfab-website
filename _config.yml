@@ -1,0 +1,16 @@
+---
+title: "Wish for a Butterfly"
+description: "Thoughtfully designed mindfulness cards for those navigating fertility challenges, pregnancy loss, and birth trauma. Find strength and peace through life's tender transitions."
+url: "https://wfab.org"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# SEO
+author: "Wish for a Butterfly"
+twitter:
+  card: summary
